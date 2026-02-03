@@ -2,7 +2,7 @@ from google import genai
 from google.genai import types
 import pathlib
 
-GOOGLE_API_KEY = "AIzaSyCYb3v6G1b8ObCyskSNyWtg4bkK4VZ43iw"
+GOOGLE_API_KEY = ""
 client = genai.Client(api_key=GOOGLE_API_KEY)
 
 def create_prompt_with_user_info(user_info, user_question):
@@ -62,3 +62,4 @@ def healthcare_policy_agent(pdf_path):
 if __name__ == "__main__":
     pdf_path = "C:/Users/nishank.jain/OneDrive - Fractal Analytics Limited/Desktop/GenAI/Health_Policy_Recommendation_System/Health_policy_details.pdf"  # Update with actual PDF path
     healthcare_policy_agent(pdf_path)
+

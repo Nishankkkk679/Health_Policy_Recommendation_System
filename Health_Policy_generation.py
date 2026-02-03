@@ -60,6 +60,7 @@ def healthcare_policy_agent(pdf_path):
     print("\nThank you for using HealthSecure Insurance Advisor. Have a great day!")
 
 if __name__ == "__main__":
-    pdf_path = "C:/Users/nishank.jain/OneDrive - Fractal Analytics Limited/Desktop/GenAI/Health_Policy_Recommendation_System/Health_policy_details.pdf"  # Update with actual PDF path
+    pdf_path = ""  # Update with actual PDF path
     healthcare_policy_agent(pdf_path)
+
 
